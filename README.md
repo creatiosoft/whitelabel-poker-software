@@ -1,19 +1,31 @@
 # White Label Poker Software by Creatiosoft
 
-> **This repository holds no source code.** It is the public product overview of Creatiosoft's white label poker software, a hosted platform that we set up, run and support for poker operators. Full details: **[creatiosoft.com/white-label-poker-software](https://creatiosoft.com/white-label-poker-software)**
+**Launch your own online poker brand within 2 weeks.** Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. No setup fee.
 
-Creatiosoft has built poker platforms since 2012 and works only on poker. Our team is in Noida, India, and we have a US office in Mountain View, California. The platform powers 10+ live poker brands, including PokerBoss, Raize Poker, VG Poker and Hijack Poker.
+**[Book a demo](https://creatiosoft.com/contact?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)** · **[Try the demo on Telegram](https://telegram.me/iamrishabh22)** · [See pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) · [Full product page](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
+
+![Creatiosoft white label poker app: cash game lobby with bad beat jackpot, and an NLH table list with bomb pots](https://creatiosoft.com/assets/images/white-label/wl-hero.webp)
+
+> **This repository holds no source code.** It is the public product overview of Creatiosoft's white label poker software, a hosted platform that we set up, run and support for poker operators.
+
+Creatiosoft has built poker platforms since 2012 and works only on poker. Our team is in Noida, India, and we have a US office in Mountain View, California. Live brands on our platform include PokerBoss, Raize Poker, VG Poker and Hijack Poker.
 
 ## What is white label poker software?
 
 White label poker software is a complete poker platform that runs under your brand. The games, tournaments, player apps, operator back office, hosting and support already exist, so you launch on a proven platform instead of building one from scratch.
 
-With Creatiosoft, a standard setup without customization goes live **within 2 weeks**.
+## Who it is for
+
+- **New poker operators** who want a real-money poker room live fast, without hiring a development team
+- **Online casinos** that want to add a poker room inside their existing site and wallet
+- **Existing poker rooms** moving to a platform that is hosted, maintained and kept up to date for them
 
 ## What you get
 
+![The same poker apps on web, Android, iOS, and Windows and Mac](https://creatiosoft.com/assets/images/white-label/wl-brand.webp)
+
 **Player apps**
-- Your brand on Android, iOS, web and desktop
+- Your brand on Android, iOS, web, and Windows and Mac
 
 **Games and tournaments**
 - Texas Hold'em and Omaha cash games
@@ -35,6 +47,8 @@ With Creatiosoft, a standard setup without customization goes live **within 2 we
 - Seamless integration with your existing casino wallet, at no separate fee
 - Payment gateways: you sign up with the providers you choose, and we integrate them
 
+![A poker room running inside a casino site, sharing one wallet](https://creatiosoft.com/assets/images/white-label/wl-casino.webp)
+
 **Player pool**
 - Run your own player pool, or join the Creatiosoft Poker Network, our live shared player network. Joining the network is a dedicated partnership agreed on a call.
 
@@ -47,7 +61,7 @@ With Creatiosoft, a standard setup without customization goes live **within 2 we
 - $1,000 a month plus 9% of what your tables earn (rake, tournament fees and time fees)
 - Custom features are quoted after a call
 
-See [creatiosoft.com/pricing](https://creatiosoft.com/pricing).
+See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
 
 ## Technology
 
@@ -56,11 +70,24 @@ See [creatiosoft.com/pricing](https://creatiosoft.com/pricing).
 - **Real-time play:** Node.js and Socket.IO
 - **Data:** MongoDB and Redis
 
-More at [creatiosoft.com/technology](https://creatiosoft.com/technology).
+More at [creatiosoft.com/technology](https://creatiosoft.com/technology?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
 
-## Licensing
+## FAQ
 
-Creatiosoft provides the technology. We hold no gaming licence and do not obtain one for operators: you apply for your own in the markets you serve. Our [poker licensing guide](https://creatiosoft.com/poker-licensing-guide) covers the main routes.
+**How fast can I launch?**
+A standard setup without customization goes live within 2 weeks.
+
+**Do I get the source code?**
+No. White label is a hosted platform: we run, maintain and update it for you. Operators with their own developers can ask about a [source code licence](https://creatiosoft.com/poker-software-for-sale?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
+
+**Do you provide the gaming licence?**
+No. Creatiosoft provides the technology and holds no gaming licence. You apply for your own in the markets you serve; our [poker licensing guide](https://creatiosoft.com/poker-licensing-guide?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) covers the main routes.
+
+**Can I add poker to my casino?**
+Yes. The poker room connects to your existing casino wallet, so players use one account and one balance. This integration has no separate fee.
+
+**Do my players share tables with other operators?**
+Only if you choose to. Run your own player pool, or join the Creatiosoft Poker Network.
 
 ## Get started
 
@@ -68,4 +95,4 @@ Creatiosoft provides the technology. We hold no gaming licence and do not obtain
 2. See a live demo of the player apps and the back office.
 3. We set up your brand, and your platform goes live.
 
-**[Book a demo](https://creatiosoft.com/contact)** · [White label poker software](https://creatiosoft.com/white-label-poker-software) · [Company facts](https://creatiosoft.com/facts)
+**[Book a demo](https://creatiosoft.com/contact?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)** · Email [sales@creatiosoft.com](mailto:sales@creatiosoft.com) · WhatsApp [+91 88609 12115](https://wa.me/918860912115) · [Company facts](https://creatiosoft.com/facts?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
