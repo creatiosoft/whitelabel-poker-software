@@ -29,6 +29,7 @@ White label poker software is a complete poker platform that runs under your bra
 - **New poker operators** who want a real-money poker room live fast, without hiring a development team
 - **Online casinos** that want to add a poker room inside their existing site and wallet
 - **Existing poker rooms** moving to a platform that is hosted, maintained and kept up to date for them
+- **Sportsbooks, iGaming platforms and aggregators** that want to add poker to the platform they already run, or offer it to their operators: see [add poker to your platform](https://creatiosoft.com/add-poker-to-your-platform?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
 
 ## What you get
 
