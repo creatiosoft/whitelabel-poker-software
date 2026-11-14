@@ -8,7 +8,17 @@
 
 > **This repository holds no source code.** It is the public product overview of Creatiosoft's white label poker software, a hosted platform that we set up, run and support for poker operators.
 
-Creatiosoft has built poker platforms since 2012 and works only on poker. Our team is in Noida, India, and we have a US office in Mountain View, California. Live brands on our platform include PokerBoss, Raize Poker, VG Poker and Hijack Poker.
+**Creatiosoft** (Creatiosoft Solutions Private Limited) is a B2B poker infrastructure and white label platform company, founded in 2012 and headquartered in Noida, India, with a US office in Mountain View, California. It works only on poker and helps poker operators and gaming businesses launch and run their own branded poker platforms. Live brands on the platform include PokerBoss, Raize Poker, VG Poker and Hijack Poker.
+
+**Key facts**
+- Launch: a standard white label setup goes live within 2 weeks
+- Price: no setup fee, $1,000 a month plus 9% of what the tables earn
+- RNG: Fortuna with AES-CTR, certified by iTech Labs against the UK Gambling Commission's technical standards
+- Hosting: Creatiosoft hosts, maintains and supports every white label platform
+- Player pool: the operator's own, or the Creatiosoft Poker Network
+- Licence: Creatiosoft provides technology only; operators hold their own gaming licence
+
+All verified company facts, each with its source: [FACTS.md](FACTS.md) · [creatiosoft.com/facts](https://creatiosoft.com/facts) · [facts.json](https://creatiosoft.com/facts.json) · [llms.txt](https://creatiosoft.com/llms.txt)
 
 ## What is white label poker software?
 
@@ -59,9 +69,20 @@ White label poker software is a complete poker platform that runs under your bra
 
 - No setup fee
 - $1,000 a month plus 9% of what your tables earn (rake, tournament fees and time fees)
-- Custom features are quoted after a call
+- The first three months ($3,000) are paid in advance to reserve and set up servers
+- Custom features are quoted after a call; casino wallet integration has no separate fee
 
 See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
+
+## White label, source code licence or custom development?
+
+| | White label | Source code licence | Hire Creatiosoft developers |
+|---|---|---|---|
+| Best for | Operators who want to launch fast without a tech team | Operators with their own development team | Operators who need extra features built for their platform |
+| Who hosts | Creatiosoft | Agreed on a call; the licensee can host under a dedicated deal | Creatiosoft (work stays part of the Creatiosoft platform) |
+| Time to start | Live within 2 weeks (standard setup) | Agreed on a call | Developers start within one week |
+| Price | No setup fee, $1,000 a month plus 9% | Agreed on a call | Rates on a call, minimum one month |
+| Learn more | [White label poker software](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Poker source code licence](https://creatiosoft.com/poker-software-for-sale?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Hire poker developers](https://creatiosoft.com/hire-poker-game-software-developer?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) |
 
 ## Technology
 
