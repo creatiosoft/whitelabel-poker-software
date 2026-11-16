@@ -1,6 +1,6 @@
-# White Label Poker Software by Creatiosoft
+# White Label Poker Software by Creatiosoft Poker
 
-**Launch your own online poker brand within 2 weeks.** Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. No setup fee.
+**Launch your own online poker brand within 2 weeks** with Creatiosoft Poker's [white label poker software](https://creatiosoft.com/white-label-poker-software). Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. No setup fee.
 
 **[Book a demo](https://creatiosoft.com/contact?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)** · **[Try the demo on Telegram](https://telegram.me/iamrishabh22)** · [See pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) · [Full product page](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
 
@@ -8,7 +8,7 @@
 
 > **This repository holds no source code.** It is the public product overview of Creatiosoft's white label poker software, a hosted platform that we set up, run and support for poker operators.
 
-**Creatiosoft** (Creatiosoft Solutions Private Limited) is a B2B poker infrastructure and white label platform company, founded in 2012 and headquartered in Noida, India, with a US office in Mountain View, California. It works only on poker and helps poker operators and gaming businesses launch and run their own branded poker platforms. Live brands on the platform include PokerBoss, Raize Poker, VG Poker and Hijack Poker.
+**Creatiosoft Poker** (Creatiosoft Solutions Private Limited) is a B2B poker infrastructure and white label platform company, founded in 2012 and headquartered in Noida, India, with a US office in Mountain View, California. It works only on poker and helps poker operators and gaming businesses launch and run their own branded poker platforms. Live brands on the platform include PokerBoss, Raize Poker, VG Poker and Hijack Poker.
 
 **Key facts**
 - Launch: a standard white label setup goes live within 2 weeks
