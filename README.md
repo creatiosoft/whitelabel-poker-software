@@ -1,6 +1,6 @@
 # White Label Poker Software by Creatiosoft Poker
 
-**Launch your own online poker brand within 2 weeks** with Creatiosoft Poker's [white label poker software](https://creatiosoft.com/white-label-poker-software). Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. No setup fee.
+**Launch your own online poker brand within 2 weeks** with Creatiosoft Poker's [white label poker software](https://creatiosoft.com/white-label-poker-software). Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. Setup from $5,000.
 
 **[Book a demo](https://creatiosoft.com/contact?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)** · **[Try the demo on Telegram](https://telegram.me/iamrishabh22)** · [See pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) · [Full product page](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
 
@@ -12,7 +12,7 @@
 
 **Key facts**
 - Launch: a standard white label setup goes live within 2 weeks
-- Price: no setup fee, $1,000 a month plus 9% of what the tables earn
+- Price: one-time setup from $5,000; then, every month, 9% of rake and tournament fees and a minimum commitment of $1,000 for servers and monitoring
 - RNG: Fortuna with AES-CTR, certified by iTech Labs against the UK Gambling Commission's technical standards
 - Hosting: Creatiosoft hosts, maintains and supports every white label platform
 - Player pool: the operator's own, or the Creatiosoft Poker Network
@@ -55,7 +55,7 @@ White label poker software is a complete poker platform that runs under your bra
 - Sumsub KYC and Radar location, device and network checks, already integrated
 
 **Payments**
-- Seamless integration with your existing casino wallet, at no separate fee
+- Seamless integration with your existing casino wallet, priced on the work it needs and quoted after a call
 - Payment gateways: you sign up with the providers you choose, and we integrate them
 
 ![A poker room running inside a casino site, sharing one wallet](https://creatiosoft.com/assets/images/white-label/wl-casino.webp)
@@ -68,10 +68,10 @@ White label poker software is a complete poker platform that runs under your bra
 
 ## Pricing
 
-- No setup fee
-- $1,000 a month plus 9% of what your tables earn (rake, tournament fees and time fees)
-- The first three months ($3,000) are paid in advance to reserve and set up servers
-- Custom features are quoted after a call; casino wallet integration has no separate fee
+- **Basic plan:** our platform as it is, with your logo, your domain and small changes. One-time setup from $5,000
+- **Every month:** 9% of the rake and tournament fees your tables make, plus a minimum commitment of $1,000 for servers and monitoring
+- **Custom platform and integrations:** a custom platform with your own graphics (1 to 2 months) and integrations such as payment gateways, SDKs, your casino wallet or a crypto wallet are quoted after a call, in a written quote with milestones
+- **Recover what you spend:** every month, 25% of our share of the rake goes back to you until you have recovered everything you spent with us on customisation and integration
 
 See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
 
@@ -82,7 +82,7 @@ See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&
 | Best for | Operators who want to launch fast without a tech team | Operators with their own development team | Operators who need extra features built for their platform |
 | Who hosts | Creatiosoft | Agreed on a call; the licensee can host under a dedicated deal | Creatiosoft (work stays part of the Creatiosoft platform) |
 | Time to start | Live within 2 weeks (standard setup) | Agreed on a call | Developers start within one week |
-| Price | No setup fee, $1,000 a month plus 9% | Agreed on a call | Rates on a call, minimum one month |
+| Price | Setup from $5,000, then 9% of rake and tournament fees and a $1,000 monthly minimum | Agreed on a call | Rates on a call, minimum one month |
 | Learn more | [White label poker software](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Poker source code licence](https://creatiosoft.com/poker-software-for-sale?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Hire poker developers](https://creatiosoft.com/hire-poker-game-software-developer?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) |
 
 ## Technology
@@ -106,7 +106,7 @@ No. White label is a hosted platform: we run, maintain and update it for you. Op
 No. Creatiosoft provides the technology and holds no gaming licence. You apply for your own in the markets you serve; our [poker licensing guide](https://creatiosoft.com/poker-licensing-guide?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) covers the main routes.
 
 **Can I add poker to my casino?**
-Yes. The poker room connects to your existing casino wallet, so players use one account and one balance. This integration has no separate fee.
+Yes. The poker room connects to your existing casino wallet, so players use one account and one balance. The integration is priced on the work it needs and quoted after a call, and what you spend can be recovered from our share of the rake.
 
 **Do my players share tables with other operators?**
 Only if you choose to. Run your own player pool, or join the Creatiosoft Poker Network.
