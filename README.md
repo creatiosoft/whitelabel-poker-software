@@ -1,6 +1,6 @@
 # White Label Poker Software by Creatiosoft Poker
 
-**Launch your own online poker brand within 2 weeks** with Creatiosoft Poker's [white label poker software](https://creatiosoft.com/white-label-poker-software). Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. Pricing is agreed after a demo, based on your market and the customisation you need.
+**Launch your own online poker brand within 2 weeks** with Creatiosoft Poker's [white label poker software](https://creatiosoft.com/white-label-poker-software). Your logo and colours on Android, iOS, web and desktop, on a platform that already runs 10+ live poker brands. No one-size-fits-all price: a fair 9% of rake ($1,500 monthly minimum), and 25% of our rake share back toward your customization.
 
 **[Book a demo](https://creatiosoft.com/contact?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)** · **[Try the demo on Telegram](https://telegram.me/iamrishabh22)** · [See pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) · [Full product page](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo)
 
@@ -12,7 +12,7 @@
 
 **Key facts**
 - Launch: a standard white label setup goes live within 2 weeks
-- Price: first we check that our poker platform fits your market and the customisation you need; then we offer a win-win partnership. Custom work is quoted before it starts and recovered through 25% of our rake share every month
+- Price: 9% of rake with a $1,500 monthly minimum covering servers and monitoring; custom work is scoped first, and 25% of our rake share is credited back toward your customization costs
 - RNG: Fortuna with AES-CTR, certified by iTech Labs against the UK Gambling Commission's technical standards
 - Hosting: Creatiosoft hosts, maintains and supports every white label platform
 - Player pool: the operator's own, or the Creatiosoft Poker Network
@@ -68,10 +68,13 @@ White label poker software is a complete poker platform that runs under your bra
 
 ## Pricing
 
-- **Fit first:** together we check, usually on a demo call, that our poker platform is right for your market and what customisation you need. Based on that we offer a win-win partnership
-- **Included:** hosting, maintenance, updates and support. No hidden terms
-- **Custom platform and integrations:** a custom platform with your own graphics (1 to 2 months) and integrations such as payment gateways, SDKs, your casino wallet or a crypto wallet are quoted before they start, in a written quote that can be paid in milestones
-- **Recover what you spend:** every month, 25% of our share of the rake goes back to you until you have recovered everything you spent with us on customisation and integration
+**Custom-built for your room. Priced for mutual growth.**
+
+Every operator needs something different: custom poker variants, tailored graphics, or unique features. We scope your exact needs first and build a flexible deal around the customization required.
+
+- **9% platform fee** ($1,500/mo minimum covering servers and monitoring)
+- **25% rake-share rebate** credited back to help fund your customizations
+- **Included:** hosting, maintenance, updates and support
 
 See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wl_repo).
 
@@ -82,7 +85,7 @@ See [creatiosoft.com/pricing](https://creatiosoft.com/pricing?utm_source=github&
 | Best for | Operators who want to launch fast without a tech team | Operators with their own development team | Operators who need extra features built for their platform |
 | Who hosts | Creatiosoft | Agreed on a call; the licensee can host under a dedicated deal | Creatiosoft (work stays part of the Creatiosoft platform) |
 | Time to start | Live within 2 weeks (standard setup) | Agreed on a call | Developers start within one week |
-| Price | Win-win partnership, agreed after a demo based on market fit and customisation | Agreed on a call | Rates on a call, minimum one month |
+| Price | 9% of rake ($1,500/mo minimum), 25% of our rake share back toward customization | Agreed on a call | Rates on a call, minimum one month |
 | Learn more | [White label poker software](https://creatiosoft.com/white-label-poker-software?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Poker source code licence](https://creatiosoft.com/poker-software-for-sale?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) | [Hire poker developers](https://creatiosoft.com/hire-poker-game-software-developer?utm_source=github&utm_medium=readme&utm_campaign=wl_repo) |
 
 ## Technology
